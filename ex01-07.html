@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let arr = [5, 2, 9, 1, 7, 10, 21, 32, 52, 22];
+
+        arr.sort(function (a, b) {
+            return b - a; // a - b 小さい順　b - a 大きい順
+        });// >0 bを前に並べ
+        // <0 aを前に並べる
+        // = 0 そのまま 
+
+        console.log(arr);
+
+    </script>
+
+</body>
+
+</html>
